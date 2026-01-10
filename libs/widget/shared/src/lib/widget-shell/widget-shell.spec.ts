@@ -19,6 +19,8 @@ describe('WidgetShell', () => {
 
     fixture = TestBed.createComponent(WidgetShell);
     component = fixture.componentInstance;
+    fixture.componentRef.setInput('type', 'clock');
+    fixture.componentRef.setInput('data', {});
     await fixture.whenStable();
   });
 

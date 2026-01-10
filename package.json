@@ -6,7 +6,8 @@
     "run": "npx nx serve nocti-nexus",
     "build": "npx nx run-many --target=build --all",
     "test": "npx nx run-many --target=test --all",
-    "lint": "npx nx run-many --target=lint --all"
+    "lint": "npx nx run-many --target=lint --all",
+    "allAffected": "npx nx affected -t lint test build"
   },
   "private": true,
   "dependencies": {
