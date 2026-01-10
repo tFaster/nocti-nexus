@@ -1,1 +1,38 @@
-/* You can add global styles to this file, and also import other style files */
+@use 'modern-normalize';
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --font-family-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+  'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+  'Noto Color Emoji';
+  --font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+  'Courier New', monospace;
+
+  --font-family: Roboto;
+  --font-weight-normal: 200;
+  --font-weight-bolder: 400;
+
+  --font-size-normal: 1rem;
+  --font-size-large: 3.8rem;
+
+  --main-padding: 0.5rem;
+  --card-padding: 1rem 1.25rem;
+
+  --primary-color: white;
+  --accent-color: rgb(92, 131, 116);
+  --background-color: black;
+
+  --card-border-radius: 0.6rem;
+  --card-border-width: 1px;
+  --card-border-color: rgba(255, 255, 255, 0.1);
+  --card-background-color: rgb(18, 18, 18);
+  --card-layout-gap: 1rem;
+}
+
+body {
+  font-family: var(--font-family), sans-serif;
+  font-weight: var(--font-weight-normal);
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  padding: var(--main-padding);
+}

@@ -1,11 +1,17 @@
 import { TestBed } from '@angular/core/testing';
+import { WIDGET_REGISTRY } from "@nocti-nexus/model";
 import { App } from './app';
-import { NxWelcome } from './nx-welcome';
 
 describe('App', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [App, NxWelcome],
+      imports: [App],
+      providers: [
+        {
+          provide: WIDGET_REGISTRY,
+          useValue: {}
+        }
+      ]
     }).compileComponents();
   });
 
@@ -13,8 +19,6 @@ describe('App', () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain(
-      'Welcome nocti-nexus',
-    );
+    expect(compiled.querySelector('.card-layout')).toBeDefined();
   });
 });

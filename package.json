@@ -2,7 +2,11 @@
   "name": "@nocti-nexus/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "run": "npx nx serve nocti-nexus",
+    "build": "npx nx run-many --target=build --all",
+    "test": "npx nx run-many --target=test --all"
+  },
   "private": true,
   "dependencies": {
     "@angular/common": "~21.0.0",
@@ -11,6 +15,9 @@
     "@angular/forms": "~21.0.0",
     "@angular/platform-browser": "~21.0.0",
     "@angular/router": "~21.0.0",
+    "home-assistant-js-websocket": "^9.6.0",
+    "modern-normalize": "^3.0.1",
+    "ngx-echarts": "^21.0.0",
     "rxjs": "~7.8.0"
   },
   "devDependencies": {
@@ -33,10 +40,15 @@
     "@swc/helpers": "~0.5.11",
     "@typescript-eslint/utils": "^8.40.0",
     "angular-eslint": "^21.0.1",
+    "autoprefixer": "^10.4.0",
     "eslint": "^9.8.0",
     "eslint-config-prettier": "^10.0.0",
     "jsdom": "^27.1.0",
+    "jsonc-eslint-parser": "^2.1.0",
+    "ng-packagr": "~21.0.0",
     "nx": "22.3.3",
+    "postcss": "^8.4.5",
+    "postcss-url": "~10.1.3",
     "prettier": "~3.6.2",
     "tslib": "^2.3.0",
     "typescript": "~5.9.2",

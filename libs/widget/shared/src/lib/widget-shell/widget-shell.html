@@ -1,0 +1,5 @@
+@if (loadedComponent()) {
+  <ng-container *ngComponentOutlet="loadedComponent(); inputs: widgetInputs()"/>
+} @else {
+  <div class="loader">Loading widget...</div>
+}
