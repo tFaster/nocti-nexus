@@ -10,11 +10,27 @@
     "importHelpers": true,
     "target": "es2015",
     "module": "esnext",
-    "lib": ["es2020", "dom"],
+    "lib": [
+      "es2020",
+      "dom"
+    ],
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@nocti-nexus/widget-shell": [
+        "libs/widget/shared/src/index.ts"
+      ],
+      "@nocti-nexus/clock": [
+        "libs/widget/feature-clock/src/index.ts"
+      ],
+      "@nocti-nexus/model": [
+        "libs/widget/model/src/index.ts"
+      ]
+    }
   },
-  "exclude": ["node_modules", "tmp"]
+  "exclude": [
+    "node_modules",
+    "tmp"
+  ]
 }

@@ -1,0 +1,18 @@
+:host {
+  display: block;
+  padding: var(--card-padding);
+  text-align: center;
+  width: 100%;
+}
+
+.time {
+  font-size: var(--font-size-large);
+  font-weight: var(--font-weight-normal);
+  color: var(--primary-color);
+}
+
+.date {
+  font-size: var(--font-size-normal);
+  font-weight: var(--font-weight-bolder);
+  color: var(--accent-color);
+}

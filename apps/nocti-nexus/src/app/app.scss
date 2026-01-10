@@ -1,0 +1,29 @@
+:host {
+  user-select: none;
+}
+
+.card-layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--card-layout-gap);
+}
+
+.card-row {
+  flex: 1 1 0;
+  display: flex;
+  gap: var(--card-layout-gap);
+}
+
+.flex-1 {
+  flex: 1 1 0;
+}
+
+
+.card {
+  position: relative;
+  display: block;
+  overflow: clip;
+  background: var(--card-background-color);
+  border-radius: var(--card-border-radius);
+  border: var(--card-border-width) solid var(--card-border-color);
+}
