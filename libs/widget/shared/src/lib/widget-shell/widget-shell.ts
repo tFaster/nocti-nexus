@@ -1,5 +1,5 @@
 import { NgComponentOutlet } from "@angular/common";
-import { ChangeDetectionStrategy, Component, effect, inject, input, signal, Type } from '@angular/core';
+import { ChangeDetectionStrategy, Component, effect, inject, input, signal, type Type } from '@angular/core';
 import { WIDGET_REGISTRY, type WidgetLoader, type WidgetType } from "@nocti-nexus/model";
 
 @Component({
