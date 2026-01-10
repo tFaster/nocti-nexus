@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "peerDependencies": {
     "@angular/core": "^21.0.0",
+    "@angular/platform-browser": "^21.0.0",
     "@nocti-nexus/model": "^0.0.1"
   },
   "sideEffects": false

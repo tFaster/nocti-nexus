@@ -1,4 +1,4 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { type ComponentFixture, TestBed } from '@angular/core/testing';
 import { WIDGET_REGISTRY } from "@nocti-nexus/model";
 import { WidgetShell } from './widget-shell';
 
