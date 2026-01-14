@@ -1,11 +1,11 @@
 {
-  "name": "widget-shell",
+  "name": "widget-shared",
   "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "sourceRoot": "libs/widget/shared/src",
   "prefix": "lib",
   "projectType": "library",
   "tags": [
-    "scope:shared",
+    "scope:widget",
     "type:ui"
   ],
   "targets": {

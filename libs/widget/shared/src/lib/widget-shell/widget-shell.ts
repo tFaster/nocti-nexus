@@ -1,6 +1,6 @@
 import { NgComponentOutlet } from "@angular/common";
 import { ChangeDetectionStrategy, Component, effect, inject, input, signal, type Type } from '@angular/core';
-import { WIDGET_REGISTRY, type WidgetLoader, type WidgetType } from "@nocti-nexus/model";
+import { WIDGET_REGISTRY, type WidgetLoader, type WidgetType } from "@nocti-nexus/widget-model";
 
 @Component({
   selector: 'nn-widget-shell',

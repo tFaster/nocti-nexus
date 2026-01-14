@@ -1,6 +1,6 @@
 import { type ApplicationConfig, provideBrowserGlobalErrorListeners, } from '@angular/core';
 import { provideRouter } from '@angular/router';
-import { WIDGET_REGISTRY } from "@nocti-nexus/model";
+import { WIDGET_REGISTRY } from "@nocti-nexus/widget-model";
 import { appRoutes } from './app.routes';
 
 export const appConfig: ApplicationConfig = {
@@ -10,7 +10,7 @@ export const appConfig: ApplicationConfig = {
     {
       provide: WIDGET_REGISTRY,
       useValue: {
-        clock: () => import('@nocti-nexus/clock').then(m => m.ClockComponent),
+        clock: () => import('@nocti-nexus/widget-clock').then(m => m.ClockComponent),
       }
     }
   ],

@@ -1,5 +1,5 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing';
-import { WIDGET_REGISTRY } from "@nocti-nexus/model";
+import { WIDGET_REGISTRY } from "@nocti-nexus/widget-model";
 import { WidgetShell } from './widget-shell';
 
 describe('WidgetShell', () => {
