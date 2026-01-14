@@ -1,10 +1,13 @@
 {
-  "name": "clock",
+  "name": "widget-feature-clock",
   "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "sourceRoot": "libs/widget/feature-clock/src",
   "prefix": "lib",
   "projectType": "library",
-  "tags": [],
+  "tags": [
+    "scope:widget",
+    "type:feature"
+  ],
   "targets": {
     "build": {
       "executor": "@nx/angular:ng-packagr-lite",

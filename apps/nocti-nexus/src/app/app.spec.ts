@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { WIDGET_REGISTRY } from "@nocti-nexus/model";
+import { WIDGET_REGISTRY } from "@nocti-nexus/widget-model";
 import { App } from './app';
 
 describe('App', () => {

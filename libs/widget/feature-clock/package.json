@@ -1,10 +1,10 @@
 {
-  "name": "@nocti-nexus/clock",
+  "name": "@nocti-nexus/widget-clock",
   "version": "0.0.1",
   "peerDependencies": {
     "@angular/core": "^21.0.0",
     "@angular/platform-browser": "^21.0.0",
-    "@nocti-nexus/model": "^0.0.1"
+    "@nocti-nexus/widget-model": "^0.0.1"
   },
   "sideEffects": false
 }

@@ -1,10 +1,13 @@
 {
-  "name": "model",
+  "name": "widget-model",
   "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "sourceRoot": "libs/widget/model/src",
   "prefix": "lib",
   "projectType": "library",
-  "tags": [],
+  "tags": [
+    "scope:widget",
+    "type:model"
+  ],
   "targets": {
     "build": {
       "executor": "@nx/angular:ng-packagr-lite",

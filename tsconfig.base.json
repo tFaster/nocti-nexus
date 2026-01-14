@@ -18,14 +18,17 @@
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@nocti-nexus/widget-shell": [
-        "libs/widget/shared/src/index.ts"
-      ],
-      "@nocti-nexus/clock": [
+      "@nocti-nexus/widget-clock": [
         "libs/widget/feature-clock/src/index.ts"
       ],
-      "@nocti-nexus/model": [
+      "@nocti-nexus/dashboard": [
+        "libs/dashboard/feature-dashboard/src/index.ts"
+      ],
+      "@nocti-nexus/widget-model": [
         "libs/widget/model/src/index.ts"
+      ],
+      "@nocti-nexus/widget-shared": [
+        "libs/widget/shared/src/index.ts"
       ]
     }
   },
